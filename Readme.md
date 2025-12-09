@@ -1,76 +1,56 @@
 # 🎓 AI Personalized Learning Companion
-A Streamlit-based application designed to enhance learning through personalized assistance and user authentication.  
-This repository contains the **clean GitHub version** of the project with **no API keys** and **no AI-processing pages**.
-
----
+A Streamlit-based application designed to personalize learning through a clean UI and secure login system.  
+This is the GitHub-safe version of the project with AI pages and API keys removed to comply with push protection.
 
 ## 📂 Project Structure
 AI_Personalized-Learning-Companion/  
-- app.py  – Main Streamlit UI with navigation  
-- auth.py – Login & access control  
-- requirements.txt – Dependencies  
-- README.md – Documentation  
+│  
+├── app.py               # Main Streamlit UI  
+├── auth.py              # User authentication logic  
+├── requirements.txt     # Dependencies  
+└── README.md            # Documentation  
 
----
+## 🚀 Current Features (Public Version)
+- 🔑 Login & authentication system  
+- 🖥️ Interactive UI with sidebar navigation  
+- 🧩 Modular structure ready for AI expansion  
 
-## 🚀 Features (Current GitHub Version)
-- 🔑 User login system  
-- 🖥️ Sidebar page navigation  
-- 🧩 Modular structure ready for AI features
-
-> AI pages (PDF Q&A, Summarizer, Test Generator) were removed from this repo to avoid exposing private API keys.
-
----
+> Full AI features (PDF Q&A, Summarizer, Test Generator) are present only in the offline working version to keep API keys secure.
 
 ## 🧠 Tech Stack
-- Streamlit (UI)  
-- Python (Backend)  
-- Session-state auth (Local user access handling)
-
----
+- Streamlit (UI)
+- Python (Backend)
+- Session-state based authentication
 
 ## ▶️ Run Locally
-
-Create & activate virtual environment:
+Create a virtual environment:
 python -m venv venv
+
+Activate it (Windows):
 venv\Scripts\activate
-
-
 
 Install dependencies:
 pip install -r requirements.txt
 
-
-
 Start the app:
 streamlit run app.py
 
-
-
----
-
-## 🔐 Security Notes
+## 🔐 Security
 The full version uses:
-- Hugging Face Token (Embeddings)
-- Groq API Key (LLM)
+- Hugging Face API Token
+- Groq LLM API Key
 
-Keys are **not included** in this repo.  
-To enable full AI functions locally:
+These were **removed** from this repo.  
+To enable AI locally:
 set HF_API_KEY=your_hf_key
 set GROQ_API_KEY=your_groq_key
 
-
-
----
-
 ## 🔮 Future Enhancements
-- Restore AI pages via secure `.env` keys
-- Personalized study recommendations
-- Student progress analytics
-- Deploy on Streamlit Cloud
-- Secure hashed user credentials
-
----
+- Restore AI pages via `.env` secrets  
+- Personalized study recommendations  
+- Student progress analytics  
+- Streamlit Cloud deployment  
+- Encrypted user credentials  
 
 ## 👩‍💻 Author
-Developed as part of final-year AI learning application work.
+Created as part of final-year academic AI application development.
